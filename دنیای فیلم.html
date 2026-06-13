@@ -1,0 +1,814 @@
+دنیای فیلم
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>ویترین فیلم</title>
+    <lin rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- هدر سایت -->
+    <header>
+        <h1>ویترین فیلم</h1>
+        <nav>
+            <ul>
+                <li><a href="#">ایرانی</a></li>
+                <li><a href="#">کمدی</a></li>
+                <li><a href="#">طنز</a></li>
+                <li><a href="#">ترسناک</a></li>
+                <li><a href="#">کودک</a></li>
+                <li><a href="#">درحال انتشار</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- بخش اصلی -->
+    <main>
+        <section id="banner">
+            <h2>به ویترین فیلم خوش آمدید</h2>
+            <p>اینجا دنیای سینماست...</p>
+        </section>
+    </main>
+
+    <!-- فوتر -->
+    <footer>
+        <p>تمامی حقوق محفوظ است | ویترین فیلم</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>ویترین فیلم</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>ویترین فیلم</h1>
+        <nav>
+            <!-- دسته‌بندی فیلم‌ها -->
+            <a href="#">ایرانی</a>
+            <a href="#">کمدی</a>
+            <a href="#">طنز</a>
+            <a href="#">ترسناک</a>
+            <a href="#">کودک</a>
+            <a href="#">در حال انتشار</a>
+
+            <!-- گزینه‌های کاربری و پشتیبانی -->
+            <a href="#">خرید اشتراک</a>
+            <a href="#">حساب کاربری</a>
+            <a href="#">پشتیبانی</a>
+            <a href="#">درباره ما</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>به ویترین فیلم خوش آمدید</h2>
+            <p>جدیدترین فیلم‌ها و سریال‌ها در یک جا</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>تمامی حقوق محفوظ است | ویترین فیلم</p>
+    </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>ویترین فیلم</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>ویترین فیلم</h1>
+        <nav>
+            <a href="#">ایرانی</a>
+            <a href="#">کمدی</a>
+            <a href="#">طنز</a>
+            <a href="#">ترسناک</a>
+            <a href="#">کودک</a>
+            <a href="#">در حال انتشار</a>
+
+            <a href="#">خرید اشتراک</a>
+            <a href="#">حساب کاربری</a>
+            <!-- لینک پشتیبانی که با جاوااسکریپت یه پنجره رو باز می‌کنه -->
+            <a href="#" id="support-link">پشتیبانی</a>
+            <a href="#">درباره ما</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>به ویترین فیلم خوش آمدید</h2>
+            <p>جدیدترین فیلم‌ها و سریال‌ها در یک جا</p>
+        </section>
+    </main>
+
+    <!-- بخش پشتیبانی (در ابتدا مخفی است) -->
+    <div id="support-modal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3>مرکز پشتیبانی</h3>
+            <div class="chat-window">
+                <!-- اینجا پیام‌های چت نمایش داده می‌شوند -->
+                <div class="message received">سلام! چطور می‌توانیم کمکتان کنیم؟</div>
+                <div class="message sent">سلام، من یک مشکل دارم...</div>
+            </div>
+            <div class="input-area">
+                <input type="text" id="chat-input" placeholder="پیام خود را بنویسید...">
+                <button id="send-button">ارسال</button>
+                <!-- آیکون‌های اضافی -->
+                <label for="file-upload" class="icon-button">
+                    <i class="fa fa-paperclip"></i> <!-- آیکون فایل -->
+                </label>
+                <input type="file" id="file-upload" style="display: none;">
+
+                <label for="image-upload" class="icon-button">
+                    <i class="fa fa-camera"></i> <!-- آیکون عکس -->
+                </label>
+                <input type="file" id="image-upload" accept="image/*" style="display: none;">
+
+                <button class="icon-button"><i class="fa fa-microphone"></i></button> <!-- آیکون میکروفون برای وویس -->
+                <button class="icon-button"><i class="fa fa-smile"></i></button> <!-- آیکون ایموجی -->
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>تمامی حقوق محفوظ است | ویترین فیلم</p>
+    </footer>
+
+    <script src="script.js"></script> <!-- لینک به فایل جاوااسکریپت -->
+</body>
+</html>
+/* ... کدهای قبلی CSS ... */
+
+/* استایل برای Modal پشتیبانی */
+.modal {
+    display: none; /* پیش‌فرض مخفی */
+    position: fixed; /* ثابت در صفحه */
+    z-index: 1000; /* بالای همه چیز */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto; /* اسکرول در صورت نیاز */
+    background-color: rgba(0,0,0,0.4); /* پس‌زمینه تیره */
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 5% auto; /* فاصله از بالا و وسط */
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%; /* عرض پنجره */
+    max-width: 600px; /* حداکثر عرض */
+    border-radius: 8px;
+    position: relative;
+}
+
+.close-button {
+    color: #aaa;
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close-button:hover,
+.close-button:focus {
+    color: black;
+    text-decoration: none;
+}
+
+.chat-window {
+    height: 400px; /* ارتفاع پنجره چت */
+    overflow-y: scroll; /* اسکرول عمودی */
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+}
+
+.message {
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 15px;
+    max-width: 70%;
+    word-wrap: break-word; /* شکستن کلمات طولانی */
+}
+
+.received {
+    background-color: #e5e5ea;
+    color: black;
+    margin-right: auto; /* سمت راست */
+    border-bottom-right-radius: 3px; /* گوشه گرد */
+}
+
+.sent {
+    background-color: #007aff;
+    color: white;
+    margin-left: auto; /* سمت چپ */
+    border-bottom-left-radius: 3px;
+}
+
+.input-area {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* فاصله بین عناصر */
+}
+
+#chat-input {
+    flex-grow: 1; /* گرفتن فضای باقی‌مانده */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.send-button {
+    padding: 10px 15px;
+    background-color: #007aff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.icon-button {
+    background: none;
+    border: none;
+    font-size: 20px; /* اندازه آیکون‌ها */
+    cursor: pointer;
+    color: #555;
+    padding: 5px;
+}
+
+.icon-button:hover {
+    color: #007aff;
+}
+
+/* برای نمایش فایل‌ها یا عکس‌ها در پنجره چت (نیاز به JS دارد) */
+.attachment {
+    display: inline-block;
+    margin: 5px;
+    border: 1px solid #ccc;
+    padding: 5px;
+    text-align: center;
+}
+.attachment img {
+    max-width: 100px;
+    height: auto;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* فونت آیکون‌ها (مثلا Font Awesome) */
+/* اگر از Font Awesome استفاده می‌کنید، باید لینک CDN آن را در <head> اضافه کنید */
+/* <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"> */
+/* ... کدهای قبلی CSS ... */
+
+/* استایل برای Modal پشتیبانی */
+.modal {
+    display: none; /* پیش‌فرض مخفی */
+    position: fixed; /* ثابت در صفحه */
+    z-index: 1000; /* بالای همه چیز */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto; /* اسکرول در صورت نیاز */
+    background-color: rgba(0,0,0,0.4); /* پس‌زمینه تیره */
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 5% auto; /* فاصله از بالا و وسط */
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%; /* عرض پنجره */
+    max-width: 600px; /* حداکثر عرض */
+    border-radius: 8px;
+    position: relative;
+}
+
+.close-button {
+    color: #aaa;
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close-button:hover,
+.close-button:focus {
+    color: black;
+    text-decoration: none;
+}
+
+.chat-window {
+    height: 400px; /* ارتفاع پنجره چت */
+    overflow-y: scroll; /* اسکرول عمودی */
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+}
+
+.message {
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 15px;
+    max-width: 70%;
+    word-wrap: break-word; /* شکستن کلمات طولانی */
+}
+
+.received {
+    background-color: #e5e5ea;
+    color: black;
+    margin-right: auto; /* سمت راست */
+    border-bottom-right-radius: 3px; /* گوشه گرد */
+}
+
+.sent {
+    background-color: #007aff;
+    color: white;
+    margin-left: auto; /* سمت چپ */
+    border-bottom-left-radius: 3px;
+}
+
+.input-area {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* فاصله بین عناصر */
+}
+
+#chat-input {
+    flex-grow: 1; /* گرفتن فضای باقی‌مانده */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.send-button {
+    padding: 10px 15px;
+    background-color: #007aff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.icon-button {
+    background: none;
+    border: none;
+    font-size: 20px; /* اندازه آیکون‌ها */
+    cursor: pointer;
+    color: #555;
+    padding: 5px;
+}
+
+.icon-button:hover {
+    color: #007aff;
+}
+
+/* برای نمایش فایل‌ها یا عکس‌ها در پنجره چت (نیاز به JS دارد) */
+.attachment {
+    display: inline-block;
+    margin: 5px;
+    border: 1px solid #ccc;
+    padding: 5px;
+    text-align: center;
+}
+.attachment img {
+    max-width: 100px;
+    height: auto;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* فونت آیکون‌ها (مثلا Font Awesome) */
+/* اگر از Font Awesome استفاده می‌کنید، باید لینک CDN آن را در <head> اضافه کنید */
+/* <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"> */
+ُdocument.addEventListener('DOMContentLoaded', () => {
+    const supportLink = document.getElementById('support-link');
+    const supportModal = document.getElementById('support-modal');
+    const closeButton = supportModal.querySelector('.close-button');
+    const chatInput = document.getElementById('chat-input');
+    const sendButton = document.getElementById('send-button');
+    const chatWindow = supportModal.querySelector('.chat-window');
+    const fileUpload = document.getElementById('file-upload');
+    const imageUpload = document.getElementById('image-upload');
+    // ممکن است برای ارسال وویس یا ایموجی دکمه‌های دیگری هم نیاز باشد
+
+    // باز کردن پنجره پشتیبانی
+    supportLink.addEventListener('click', (e) => {
+        e.preventDefault(); // جلوگیری از باز شدن لینک پیش‌فرض
+        supportModal.style.display = 'block';
+    });
+
+    // بستن پنجره پشتیبانی
+    closeButton.addEventListener('click', () => {
+        supportModal.style.display = 'none';
+    });
+
+    // بستن پنجره با کلیک بیرون آن
+    window.addEventListener('click', (event) => {
+        if (event.target === supportModal) {
+            supportModal.style.display = 'none';
+        }
+    });
+
+    // ارسال پیام
+    const sendMessage = () => {
+        const messageText = chatInput.value.trim();
+        if (messageText) {
+            const newMessage = document.createElement('div');
+            newMessage.classList.add('message', 'sent');
+            newMessage.textContent = messageText;
+            chatWindow.appendChild(newMessage);
+            chatInput.value = ''; // پاک کردن اینپوت
+            chatWindow.scrollTop = chatWindow.scrollHeight; // اسکرول به پایین
+            // اینجا باید منطق ارسال پیام به سرور (backend) اضافه شود
+        }
+    };
+
+    sendButton.addEventListener('click', sendMessage);
+
+    // ارسال پیام با کلید Enter
+    chatInput.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') {
+            sendMessage();
+        }
+    });
+
+    // مدیریت آپلود فایل
+    fileUpload.addEventListener('change', (e) => {
+        const files = e.target.files;
+        if (files.length > 0) {
+            // اینجا باید منطق نمایش فایل و ارسال آن به سرور پیاده‌سازی شود
+            for (const file of files) {
+                const attachmentDiv = document.createElement('div');
+                attachmentDiv.classList.add('attachment');
+                attachmentDiv.innerHTML = `<i class="fa fa-file"></i> ${file.name}`; // نمایش آیکون فایل و اسمش
+                chatWindow.appendChild(attachmentDiv);
+                // باید فایل واقعی را به سرور ارسال کرد
+            }
+            chatWindow.scrollTop = chatWindow.scrollHeight;
+        }
+    });
+
+    // مدیریت آپلود عکس
+    imageUpload.addEventListener('change', (e) => {
+        const files = e.target.files;
+        if (files.length > 0) {
+            for (const file of files) {
+                const reader = new FileReader();
+                reader.onload = (event) => {
+                    const imgElement = document.createElement('img');
+                    imgElement.src = event.target.result;
+                    imgElement.alt = 'Uploaded Image';
+
+                    const attachmentDiv = document.createElement('div');
+                    attachmentDiv.classList.add('attachment');
+                    attachmentDiv.appendChild(imgElement);
+                    chatWindow.appendChild(attachmentDiv);
+                    chatWindow.scrollTop = chatWindow.scrollHeight;
+                    // عکس را هم باید به سرور ارسال کرد
+                };
+                reader.readAsDataURL(file); // خواندن عکس به صورت base64
+            }
+        }
+    });
+
+    // برای دکمه‌های میکروفون (وویس) و ایموجی، باید کتابخانه‌های اضافی یا منطق پیچیده‌تری اضافه بشه.
+    // مثلاً برای ایموجی، می‌تونید یه لیست ایموجی رو نشون بدید و با کلیک روی هرکدوم، به اینپوت اضافه بشه.
+    // برای وویس هم نیاز به Web Audio API هست.
+
+});
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اشتراک‌های ویترین فیلم</title>
+    <!-- اضافه کردن لینک Font Awesome (در صورت نیاز) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .subscription-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .subscription-card {
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            width: 280px;
+            text-align: center;
+            padding: 30px 20px;
+            box-sizing: border-box;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .subscription-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .card-header {
+            margin-bottom: 20px;
+        }
+
+        .card-header .icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+            color: #4CAF50; /* رنگ پیش‌فرض */
+        }
+
+        .card-header .title {
+            font-size: 22px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .card-body {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 30px;
+            flex-grow: 1; /* باعث می‌شود بدنه کارت فضا را پر کند */
+        }
+
+        .card-body .price {
+            font-size: 28px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .card-body .features {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .card-body .features li {
+            margin-bottom: 8px;
+            color: #555;
+        }
+
+        .card-footer .buy-button {
+            display: inline-block;
+            background-color: #007bff;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .card-footer .buy-button:hover {
+            background-color: #0056b3;
+        }
+
+        /* استایل‌های مخصوص هر کارت */
+        .subscription-card.free .icon { color: #999; }
+        .subscription-card.free .buy-button { background-color: #ccc; cursor: default; }
+        .subscription-card.free .buy-button:hover { background-color: #ccc; }
+
+        .subscription-card.plus .icon { color: #FFC107; } /* زرد */
+        .subscription-card.plus .buy-button { background-color: #28a745; } /* سبز */
+        .subscription-card.plus .buy-button:hover { background-color: #218838; }
+
+        .subscription-card.vip .icon { color: #dc3545; } /* قرمز */
+        .subscription-card.vip .buy-button { background-color: #dc3545; }
+        .subscription-card.vip .buy-button:hover { background-color: #c82333; }
+
+        .subscription-card.vip .title {
+            color: #dc3545; /* عنوان VIP قرمز */
+        }
+         .subscription-card.vip .icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+            color: #dc3545; /* رنگ قرمز برای آیکون VIP */
+        }
+
+         .subscription-card.vip .icon i::after {
+            content: '⚡'; /* اضافه کردن ایموجی رعد و برق */
+            position: absolute;
+            top: -5px;
+            right: -10px;
+            font-size: 18px;
+        }
+
+         /* برای دکمه 1 ماهه، می‌توانیم از رنگ دیگری استفاده کنیم */
+        .subscription-card.one-month .icon { color: #17a2b8; } /* آبی */
+        .subscription-card.one-month .buy-button { background-color: #17a2b8; }
+        .subscription-card.one-month .buy-button:hover { background-color: #138496; }
+
+    </style>
+</head>
+<body>
+
+<div class="subscription-container">
+
+    <!-- کارت اشتراک رایگان -->
+    <div class="subscription-card free">
+        <div class="card-header">
+            <div class="icon"><i class="fas fa-times-circle"></i></div>
+            <div class="title">رایگان</div>
+        </div>
+        <div class="card-body">
+            <div class="price">0 تومان</div>
+            <ul class="features">
+                <li>دسترسی محدود</li>
+                <li>کیفیت پایه</li>
+                <li>بدون تبلیغات</li>
+            </ul>
+        </div>
+        <div class="card-footer">
+            <button class="buy-button">فعال</button>
+        </div>
+    </div>
+
+    <!-- کارت اشتراک 1 ماهه -->
+    <div class="subscription-card one-month">
+        <div class="card-header">
+            <div class="icon"><i class="fas fa-calendar-alt"></i></div>
+            <div class="title">اشتراک 1 ماه</div>
+        </div>
+        <div class="card-body">
+            <div class="price">99,000 تومان</div>
+            <ul class="features">
+                <li>دسترسی کامل</li>
+                <li>کیفیت HD</li>
+                <li>بدون تبلیغات</li>
+                <li>پشتیبانی اولویت‌دار</li>
+            </ul>
+        </div>
+        <div class="card-footer">
+            <button class="buy-button">خرید اشتراک</button>
+        </div>
+    </div>
+
+    <!-- کارت اشتراک پلاس -->
+    <div class="subscription-card plus">
+        <div class="card-header">
+            <div class="icon"><i class="fas fa-star"></i></div>
+            <div class="title">اشتراک +</div>
+        </div>
+        <div class="card-body">
+            <div class="price">149,000 تومان</div>
+            <ul class="features">
+                <li>تمام امکانات ۱ ماهه</li>
+                <li>کیفیت 4K</li>
+                <li>دسترسی زودهنگام به محتوا</li>
+                <li>پشتیبانی ویژه</li>
+            </ul>
+        </div>
+        <div class="card-footer">
+            <button class="buy-button">خرید اشتراک +</button>
+        </div>
+    </div>
+
+    <!-- کارت اشتراک VIP -->
+    <div class="subscription-card vip">
+        <div class="card-header">
+             <!-- آیکون VIP با رعد و برق -->
+            <div class="icon">
+                <i class="fas fa-crown"></i>
+                <span style="position: relative; display: inline-block;">
+                    <i class="fas fa-bolt" style="position: absolute; top: -5px; right: -10px; font-size: 18px;"></i>
+                </span>
+            </div>
+            <div class="title">اشتراک VIP⚡</div>
+        </div>
+        <div class="card-body">
+            <div class="price">199,000 تومان</div>
+            <ul class="features">
+                <li>تمام امکانات +</li>
+                <li>دسترسی به آرشیو کامل</li>
+                <li>کیفیت HDR</li>
+                <li>تماس مستقیم با پشتیبانی</li>
+            </ul>
+        </div>
+        <div class="card-footer">
+            <button class="buy-button">خرید اشتراک VIP</button>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    // اینجا می‌توانید کدهای جاوااسکریپت برای دکمه‌ها اضافه کنید
+    // مثلاً برای ارسال درخواست خرید یا نمایش پیام تأیید
+    document.querySelectorAll('.buy-button').forEach(button => {
+        button.addEventListener('click', function() {
+            const card = this.closest('.subscription-card');
+            const title = card.querySelector('.title').textContent;
+            const price = card.querySelector('.price').textContent;
+
+            // مثال: نمایش یک پیام ساده
+            alert(`شما ${title} با قیمت ${price} را انتخاب کردید. در حال انتقال به صفحه پرداخت...`);
+
+            // در اینجا می‌توانید منطق انتقال به صفحه پرداخت یا ارسال به بک‌اند را اضافه کنید
+        });
+    });
+</script>
+
+</body>
+</html>
+<div class="menu-item">
+    <i class="fas fa-ticket-alt"></i> <!-- آیکون تیکت برای اشتراک 1 ماهه -->
+    <span>اشتراک ۱ ماهه</span>
+</div>
+<div class="menu-item">
+    <i class="fas fa-microphone-alt"></i> <!-- آیکون میکروفون (برای نمایش جنبه داوری/صحبت) -->
+    <!-- برای نمایش "کله" میتوان از آیکون user در کنار میکروفون استفاده کرد یا در CSS شبیه سازی کرد -->
+    <span>پشتیبانی</span>
+</div>
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #ecf0f1;
+    padding: 15px 18px;
+    border-bottom: 1px solid #34495e;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 16px;ُ
+    font-weight: 500;
+    direction: rtl; /* راست به چپ */
+}
+
+.menu-item:hover {
+    background-color: #34495e;
+}
+
+.menu-item i {
+    font-size: 20px;
+    width: 24px;
+    text-align: center;
+    color: #95a5a6;
+}
+
+/* رنگ‌های اختصاصی */
+.menu-item:nth-child(1) i { color: #f39c12; } /* آیکون تیکت زرد/نارنجی */
+.menu-item:nth-child(2) i { color: #3498db; } /* آیکون میکروفون آبی */
+
+/* اگر بخواهیم "کله" را هم اضافه کنیم، مثلا با آیکون user */
+.menu-item:nth-child(2) {
+    /* میتوانید اینجا استایل خاصی برای ترکیب آیکون ها بدهید */
+}
+<img src="path/to/your/image.png" id="dog-cursor" class="dog-cursor" alt="dog">
+#dog-cursor {
+    position: fixed;
+    pointer-events: none; /* این خط خیلی مهم است: اجازه می‌دهد کلیک‌ها از روی سگ رد شوند */
+    width: 80px; /* اندازه سگ را اینجا تنظیم کنید */
+    z-index: 9999; /* همیشه بالاتر از همه باشد */
+    transition: transform 0.1s ease; /* برای حرکت نرم */
+}
+const dogCursor = document.getElementById('dog-cursor');
+
+document.addEventListener('mousemove', (e) => {
+    // تنظیم موقعیت سگ بر اساس مختصات موس
+    // می‌توانید با اضافه کردن عدد به e.clientX، موقعیت سگ را نسبت به نوک پیکان تنظیم کنید
+    dogCursor.style.left = (e.clientX - 20) + 'px'; 
+    dogCursor.style.top = (e.clientY - 20) + 'px';
+});
+    body {
+        cursor: none;
+    }
